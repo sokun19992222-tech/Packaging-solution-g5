@@ -81,8 +81,9 @@ h4{
     color: #0d0101;
     margin-left: 80px;
     padding: 28px 0;
-    font-size: 50px;
-    font-family: 'Times New Roman', serif !important;
+    font-weight: 700;
+    font-size: 46px;
+    font-family: 'poppins', sans-serif;
     
 }
 .last-text{
