@@ -15,11 +15,27 @@
 
     <!-- HEADER -->
     <header class="header">
-        <div class="logo">
-            <img src="/images/logo.png" alt="Mekong Packaging">
-        </div>
+        <a href="#home" class="logo">
+            <img src="/images/logo.png" alt="Mekong Pack Solutions">
+        </a>
 
-        <nav class="navbar">
+        <!-- Desktop navigation -->
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- Mobile menu button -->
+        <button class="hamburger" id="hamburger"
+            type="button" aria-label="Open navigation"
+            aria-expanded="false" aria-controls="mobileNav">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <!-- Mobile navigation -->
+        <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#products">Products</a>
@@ -28,460 +44,551 @@
     </header>
 
 
-    <!-- HOME SECTION -->
-    <section class="hero" id="home">
-        <div class="hero-container">
+    <main>
 
-            <div class="title">
-                <h1>
-                    Practical packaging.<br>
-                    Ready for your<br>
-                    business.
-                </h1>
+        <!-- HOME SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-container">
 
-                <p>
-                    From paper bags to shipping boxes, explore packaging
-                    options for your shop, growing business or next partnership.
-                </p>
+                <div class="title">
+                    <h1>
+                        Practical packaging.<br>
+                        Ready for your<br>
+                        business.
+                    </h1>
 
-                <div class="button-group">
-                    <a href="#products" class="btn btn-primary">
-                        Explore products
-                    </a>
-
-                    <a href="#contact" class="btn btn-secondary">
-                        Discuss your needs
-                    </a>
-                </div>
-            </div>
-
-            <img src="/images/hero.png" alt="Packaging products">
-        </div>
-    </section>
-
-
-    <!-- CUSTOMER NEEDS -->
-    <section class="needs-section">
-        <div class="container">
-
-            <h2 class="section-title">
-                Built around real packaging needs
-            </h2>
-
-            <div class="needs-grid">
-
-                <div class="need-card">
-                    <h3>For everyday purchases</h3>
                     <p>
-                        Walk-in customers looking for packaging bags,
-                        boxes, or small quantities today.
+                        From paper bags to shipping boxes, explore packaging
+                        options for your shop, growing business or next partnership.
                     </p>
+
+                    <div class="button-group">
+                        <a href="#products" class="btn btn-primary">
+                            Explore products
+                        </a>
+
+                        <a href="#contact" class="btn btn-secondary">
+                            Discuss your needs
+                        </a>
+                    </div>
                 </div>
 
-                <div class="need-card">
-                    <h3>For growing businesses</h3>
-                    <p>
-                        Shops and SMEs selecting packaging for deliveries,
-                        takeaways, retail, or shipments.
-                    </p>
-                </div>
-
-                <div class="need-card">
-                    <h3>For future partnerships</h3>
-                    <p>
-                        Suppliers, distributors, or brands interested
-                        in custom supply and collaboration.
-                    </p>
-                </div>
-
+                <img src="/images/hero.png" alt="Packaging products">
             </div>
-        </div>
-    </section>
-
-
-    <!-- ABOUT SECTION -->
-    <section class="hero" id="about">
-        <div class="hero-container">
-
-            <div class="title">
-                <h1>Practical Supply.<br>Human Connection.</h1>
-
-                <p>
-                    Mekong Pack Solutions is a simulated Cambodian
-                    packaging supplier based in Phnom Penh.
-                    The company has operated since 2018.
-                </p>
-
-                <p>
-                    This student website introduces paper bags,
-                    cardboard boxes, food containers and protective
-                    packaging to retail customers, businesses
-                    and potential partners.
-                </p>
-            </div>
-
-            <img src="/images/hero.png" alt="Packaging products">
-        </div>
-    </section>
-
-
-    <!-- ABOUT APPROACH -->
-    <section class="about-approach">
-        <div class="section-inner">
-
-            <h2 class="about-section-title">
-                A clear approach to packaging
-            </h2>
-
-            <p class="about-section-subtitle">
-                A useful supplier website helps people understand
-                the range and ask the right questions.
-            </p>
-
-            <div class="about-cards-grid">
-
-                <div class="about-card">
-                    <h3>Be practical</h3>
-                    <p>
-                        Organize products by use and explain
-                        the details customers should confirm.
-                    </p>
-                </div>
-
-                <div class="about-card">
-                    <h3>Be clear</h3>
-                    <p>
-                        Use straightforward language.
-                        Keep product and enquiry information easy to find.
-                    </p>
-                </div>
-
-                <div class="about-card">
-                    <h3>Be approachable</h3>
-                    <p>
-                        Make room for retail questions,
-                        business needs and partnership discussions.
-                    </p>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-
-    <!-- PRODUCTS SECTION -->
-    <section id="products">
-
-        <div class="image">
-
-            <h4>PRODUCT RANGE</h4>
-
-            <div class="middle-text">
-                Packaging for the way you work.
-            </div>
-
-            <div class="last-text">
-                Four practical categories. Share your intended use,
-                dimensions and quantity so the right options can be discussed.
-            </div>
-
-            <div class="search-box">
-                <input
-                    type="text"
-                    placeholder="Search products..."
-                    id="searchInput"
-                >
-
-                <button onclick="searchProduct()">
-                    <i class="fas fa-search"></i>
-                    Search
-                </button>
-            </div>
-
-        </div>
-
-
-        <div class="container">
-
-            <div class="first-text">
-                Browse by category
-            </div>
-
-            <div class="category-container">
-                <div class="category-box">Paper bags</div>
-                <div class="category-box">Cardboard boxes</div>
-                <div class="category-box">Food containers</div>
-                <div class="category-box">Protective packaging</div>
-            </div>
-
-
-            <div class="main-container">
-
-                <div class="card">
-                    <img src="images/for-picture/box.jpeg" alt="Paper bags">
-
-                    <p class="box">Bags</p>
-                    <h3>Paper bags</h3>
-
-                    <h5>
-                        For retail purchases and everyday carry.
-                    </h5>
-
-                    <a href="#contact" class="button-h">
-                        About this product
-                    </a>
-                </div>
-
-
-                <div class="product-card">
-                    <img src="images/for-picture/box2.jpeg" alt="Cardboard boxes">
-
-                    <p class="box">Boxes</p>
-                    <h3>Cardboard boxes</h3>
-
-                    <h5>
-                        For packing, storage and dispatch.
-                    </h5>
-
-                    <a href="#contact" class="button">
-                        About this product
-                    </a>
-                </div>
-
-
-                <div class="product-card">
-                    <img src="images/for-picture/box3.jpeg" alt="Food containers">
-
-                    <p class="box">Takeaway</p>
-                    <h3>Food containers</h3>
-
-                    <h5>
-                        Discuss size and intended food use.
-                    </h5>
-
-                    <a href="#contact" class="button">
-                        About this product
-                    </a>
-                </div>
-
-
-                <div class="product-card">
-                    <img src="images/for-picture/box4.jpeg" alt="Protective packaging">
-
-                    <p class="box">Protection</p>
-                    <h3>Protective packaging</h3>
-
-                    <h5>
-                        For wrapping and separating items.
-                    </h5>
-
-                    <a href="#contact" class="button">
-                        About this product
-                    </a>
-                </div>
-
-            </div>
-        </div>
-
-    </section>
-
-
-    <!-- PRODUCT GUIDE -->
-    <section class="guide-box">
-
-        <header class="guide-box__header">
-            <h2 class="guide-box__title">
-                Before choosing, confirm the details
-            </h2>
-
-            <p class="guide-box__subtitle">
-                Having these quick measurements ready helps us
-                recommend the exact material grade and size.
-            </p>
-        </header>
-
-        <div class="guide-box__grid">
-
-            <article class="guide-item">
-                <span class="guide-item__num">01</span>
-                <div class="guide-item__body">
-                    <h3 class="guide-item__heading">Paper bags</h3>
-                    <p class="guide-item__text">
-                        Bag dimensions, handle style and intended load.
-                    </p>
-                </div>
-            </article>
-
-            <article class="guide-item">
-                <span class="guide-item__num">02</span>
-                <div class="guide-item__body">
-                    <h3 class="guide-item__heading">Cardboard boxes</h3>
-                    <p class="guide-item__text">
-                        Internal dimensions, item weight and packing method.
-                    </p>
-                </div>
-            </article>
-
-            <article class="guide-item">
-                <span class="guide-item__num">03</span>
-                <div class="guide-item__body">
-                    <h3 class="guide-item__heading">Food containers</h3>
-                    <p class="guide-item__text">
-                        Portion size, lid fit, temperature and food suitability.
-                    </p>
-                </div>
-            </article>
-
-            <article class="guide-item">
-                <span class="guide-item__num">04</span>
-                <div class="guide-item__body">
-                    <h3 class="guide-item__heading">Protective packaging</h3>
-                    <p class="guide-item__text">
-                        Item fragility, wrapping method and amount required.
-                    </p>
-                </div>
-            </article>
-
-        </div>
-    </section>
-
-
-    <!-- CONTACT SECTION -->
-    <section id="contact">
-
-        <section class="hero">
-            <span>CONTACT / PARTNERSHIP</span>
-
-            <h1>Let's find the right starting point</h1>
-
-            <p>
-                Ask a product question, share your business requirements
-                or introduce a partnership idea.
-            </p>
         </section>
 
 
-        <section class="section2">
+        <!-- CUSTOMER NEEDS -->
+        <section class="needs-section">
+            <div class="container">
 
-            <form>
-                <h2>Send inquiry</h2>
+                <h2 class="section-title">
+                    Built around real packaging needs
+                </h2>
 
-                <p class="text-form">
-                    Fields marked required must be completed.
+                <div class="needs-grid">
+
+                    <article class="need-card">
+                        <h3>For everyday purchases</h3>
+                        <p>
+                            Walk-in customers looking for packaging bags,
+                            boxes, or small quantities today.
+                        </p>
+                    </article>
+
+                    <article class="need-card">
+                        <h3>For growing businesses</h3>
+                        <p>
+                            Shops and SMEs selecting packaging for deliveries,
+                            takeaways, retail, or shipments.
+                        </p>
+                    </article>
+
+                    <article class="need-card">
+                        <h3>For future partnerships</h3>
+                        <p>
+                            Suppliers, distributors, or brands interested
+                            in custom supply and collaboration.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="hero" id="about">
+            <div class="hero-container">
+
+                <div class="title">
+                    <h1>Practical Supply.<br>Human Connection.</h1>
+
+                    <p>
+                        Mekong Pack Solutions is a simulated Cambodian
+                        packaging supplier based in Phnom Penh.
+                        The company has operated since 2018.
+                    </p>
+
+                    <p>
+                        This student website introduces paper bags,
+                        cardboard boxes, food containers and protective
+                        packaging to retail customers, businesses
+                        and potential partners.
+                    </p>
+                </div>
+
+                <img src="/images/hero.png" alt="Packaging products">
+            </div>
+        </section>
+
+
+        <!-- ABOUT APPROACH -->
+        <section class="about-approach">
+            <div class="section-inner">
+
+                <h2 class="about-section-title">
+                    A clear approach to packaging
+                </h2>
+
+                <p class="about-section-subtitle">
+                    A useful supplier website helps people understand
+                    the range and ask the right questions.
                 </p>
 
-                <p class="text-enquiry">
-                    Enquiry type (required)
-                </p>
+                <div class="about-cards-grid">
 
-                <div class="box-btn">
-                    <button type="button" class="product-btn">
-                        Product inquiry
-                    </button>
+                    <article class="about-card">
+                        <h3>Be practical</h3>
+                        <p>
+                            Organize products by use and explain
+                            the details customers should confirm.
+                        </p>
+                    </article>
 
-                    <button type="button" class="partnership-btn">
-                        Partnership
-                    </button>
-                </div>
+                    <article class="about-card">
+                        <h3>Be clear</h3>
+                        <p>
+                            Use straightforward language.
+                            Keep product and enquiry information easy to find.
+                        </p>
+                    </article>
 
-
-                <div class="form-group1">
-
-                    <div class="fullname-form">
-                        <label>Full name</label>
-                        <input type="text" placeholder="Enter your full name">
-                    </div>
-
-                    <div class="email-form">
-                        <label>Email</label>
-                        <input type="email" placeholder="Enter your email">
-                    </div>
-
-                </div>
-
-
-                <div class="form-group2">
-
-                    <div class="company-form">
-                        <label>Company/Organization</label>
-                        <input type="text" placeholder="Enter your company name">
-                    </div>
-
-                    <div class="phone-form">
-                        <label>Phone number</label>
-                        <input type="tel" placeholder="Enter your phone number">
-                    </div>
+                    <article class="about-card">
+                        <h3>Be approachable</h3>
+                        <p>
+                            Make room for retail questions,
+                            business needs and partnership discussions.
+                        </p>
+                    </article>
 
                 </div>
+            </div>
+        </section>
 
 
-                <div class="message-form">
-                    <label>Message</label>
+        <!-- PRODUCTS SECTION -->
+        <section id="products">
+
+            <!-- Products banner -->
+            <div class="image">
+                <h4>PRODUCT RANGE</h4>
+
+                <div class="middle-text">
+                    Packaging for the way you work.
+                </div>
+
+                <div class="last-text">
+                    Four practical categories. Share your intended use,
+                    dimensions and quantity so the right options can be discussed.
+                </div>
+
+                <div class="search-box">
                     <input
                         type="text"
-                        class="message"
-                        placeholder="Tell us what you need"
+                        placeholder="Search products..."
+                        id="searchInput"
+                        aria-label="Search products"
                     >
+
+                    <button type="button" onclick="searchProduct()">
+                        <i class="fas fa-search"></i>
+                        Search
+                    </button>
+                </div>
+            </div>
+
+
+            <!-- Product categories and cards -->
+            <div class="container">
+
+                <h2 class="first-text">Browse by category</h2>
+
+                <div class="category-container">
+                    <button class="category-box" type="button">Paper bags</button>
+                    <button class="category-box" type="button">Cardboard boxes</button>
+                    <button class="category-box" type="button">Food containers</button>
+                    <button class="category-box" type="button">Protective packaging</button>
                 </div>
 
-                <button type="submit" class="btn">
-                    Send inquiry
-                </button>
 
-            </form>
+                <div class="main-container" id="productList">
+
+                    <article class="product-card">
+                        <img src="/images/1.jpg" alt="Kraft retail bags">
+                        <p class="box">Retail</p>
+                        <h3>Kraft Retail Bags</h3>
+                        <p class="product-description">Eco-friendly bags for boutiques, shops and retail products.</p>
+                        <a href="#contact" class="button">About this product</a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="/images/2.jpg" alt="Boutique shopping bags">
+                        <p class="box">Retail</p>
+                        <h3>Boutique Shopping Bags</h3>
+                        <p class="product-description">Stylish bags for clothing stores and retail businesses.</p>
+                        <a href="#contact" class="button">About this product</a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="/images/3.jpg" alt="Premium gift bags">
+                        <p class="box">Gift</p>
+                        <h3>Premium Gift Bags</h3>
+                        <p class="product-description">Elegant packaging for birthdays, celebrations and special gifts.</p>
+                        <a href="#contact" class="button">About this product</a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="/images/4.jpg" alt="Custom branded bags">
+                        <p class="box">Retail</p>
+                        <h3>Custom Branded Bags</h3>
+                        <p class="product-description">Personalized bags featuring your business logo and design.</p>
+                        <a href="#contact" class="button">About this product</a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="/images/5.jpg" alt="Premium gift boxes">
+                        <p class="box">Gift</p>
+                        <h3>Premium Gift Boxes</h3>
+                        <p class="product-description">Beautiful boxes for premium gifts and special occasions.</p>
+                        <a href="#contact" class="button">About this product</a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="/images/6.jpg" alt="Retail product boxes">
+                        <p class="box">Retail</p>
+                        <h3>Retail Product Boxes</h3>
+                        <p class="product-description">Strong packaging for retail products and store displays.</p>
+                        <a href="#contact" class="button">About this product</a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="/images/8.jpg" alt="Gift delivery boxes">
+                        <p class="box">Gift</p>
+                        <h3>Gift Delivery Boxes</h3>
+                        <p class="product-description">Protective and attractive boxes for delivering gifts.</p>
+                        <a href="#contact" class="button">About this product</a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="/images/9.jpg" alt="Custom gift boxes">
+                        <p class="box">Gift</p>
+                        <h3>Custom Gift Boxes</h3>
+                        <p class="product-description">Custom-sized boxes for personalized gift packaging.</p>
+                        <a href="#contact" class="button">About this product</a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="/images/10.jpg" alt="Food gift boxes">
+                        <p class="box">Retail</p>
+                        <h3>Food Gift Boxes</h3>
+                        <p class="product-description">Packaging for bakery gifts, snacks and food products.</p>
+                        <a href="#contact" class="button">About this product</a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="/images/11.jpg" alt="Gift food containers">
+                        <p class="box">Gift</p>
+                        <h3>Gift Food Containers</h3>
+                        <p class="product-description">Convenient packaging for sweets, snacks and treats.</p>
+                        <a href="#contact" class="button">About this product</a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="/images/12.jpg" alt="Product display trays">
+                        <p class="box">Retail</p>
+                        <h3>Product Display Trays</h3>
+                        <p class="product-description">Organized trays for presenting products in retail stores.</p>
+                        <a href="#contact" class="button">About this product</a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="/images/13.jpg" alt="Branded paper cups">
+                        <p class="box">Retail</p>
+                        <h3>Branded Paper Cups</h3>
+                        <p class="product-description">Custom printed cups for cafés and beverage shops.</p>
+                        <a href="#contact" class="button">About this product</a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="/images/14.jpg" alt="Protective gift wrapping">
+                        <p class="box">Protection</p>
+                        <h3>Protective Gift Wrapping</h3>
+                        <p class="product-description">Bubble cushioning to protect delicate gifts and products.</p>
+                        <a href="#contact" class="button">About this product</a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="/images/15.jpg" alt="Decorative packaging tape">
+                        <p class="box">Protection</p>
+                        <h3>Decorative Packaging Tape</h3>
+                        <p class="product-description">For sealing and finishing retail and gift packages.</p>
+                        <a href="#contact" class="button">About this product</a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="/images/16.jpg" alt="Gift wrapping film">
+                        <p class="box">Gift</p>
+                        <h3>Gift Wrapping Film</h3>
+                        <p class="product-description">Clear wrapping for gift baskets and product presentation.</p>
+                        <a href="#contact" class="button">About this product</a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="/images/17.jpg" alt="Protective gift inserts">
+                        <p class="box">Protection</p>
+                        <h3>Protective Gift Inserts</h3>
+                        <p class="product-description">Foam cushioning to keep gifts and fragile products secure.</p>
+                        <a href="#contact" class="button">About this product</a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="/images/18.jpg" alt="Luxury paper bags">
+                        <p class="box">Gift</p>
+                        <h3>Luxury Paper Bags</h3>
+                        <p class="product-description">Premium bags for boutiques, gifts and special occasions.</p>
+                        <a href="#contact" class="button">About this product</a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="/images/19.jpg" alt="Retail packaging boxes">
+                        <p class="box">Retail</p>
+                        <h3>Retail Packaging Boxes</h3>
+                        <p class="product-description">Professional boxes for displaying and selling products.</p>
+                        <a href="#contact" class="button">About this product</a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="/images/20.jpg" alt="Gift set containers">
+                        <p class="box">Gift</p>
+                        <h3>Gift Set Containers</h3>
+                        <p class="product-description">Packaging for beauty sets, accessories and gift collections.</p>
+                        <a href="#contact" class="button">About this product</a>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="/images/last.png" alt="Protective gift packaging">
+                        <p class="box">Protection</p>
+                        <h3>Protective Gift Packaging</h3>
+                        <p class="product-description">Protective materials for wrapping and securing gift products.</p>
+                        <a href="#contact" class="button">About this product</a>
+                    </article>
+
+                </div>
+            </div>
 
 
-            <div class="box-partnership">
+            <!-- PRODUCT GUIDE: outside the product container -->
+            <section class="guide-box">
+                <header class="guide-box__header">
+                    <h2 class="guide-box__title">
+                        Before choosing, confirm the details
+                    </h2>
 
-                <h3>Based in Phnom Penh</h3>
+                    <p class="guide-box__subtitle">
+                        Having these quick measurements ready helps us
+                        recommend the exact material grade and size.
+                    </p>
+                </header>
 
+                <div class="guide-box__grid">
+
+                    <article class="guide-item">
+                        <span class="guide-item__num">01</span>
+                        <div>
+                            <h3 class="guide-item__heading">Paper bags</h3>
+                            <p class="guide-item__text">
+                                Bag dimensions, handle style and intended load.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="guide-item">
+                        <span class="guide-item__num">02</span>
+                        <div>
+                            <h3 class="guide-item__heading">Cardboard boxes</h3>
+                            <p class="guide-item__text">
+                                Internal dimensions, item weight and packing method.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="guide-item">
+                        <span class="guide-item__num">03</span>
+                        <div>
+                            <h3 class="guide-item__heading">Food containers</h3>
+                            <p class="guide-item__text">
+                                Portion size, lid fit, temperature and food suitability.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="guide-item">
+                        <span class="guide-item__num">04</span>
+                        <div>
+                            <h3 class="guide-item__heading">Protective packaging</h3>
+                            <p class="guide-item__text">
+                                Item fragility, wrapping method and amount required.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section id="contact">
+
+            <div class="contact-hero">
+                <span>CONTACT / PARTNERSHIP</span>
+                <h1>Let's find the right starting point</h1>
                 <p>
-                    Mekong Pack Solutions<br>
-                    Phnom Penh, Cambodia
+                    Ask a product question, share your business requirements
+                    or introduce a partnership idea.
                 </p>
+            </div>
 
-                <span>Contact details</span>
 
-                <p>
-                    mekongpacksolution@gmail.com<br>
-                    +855 869 642 88
-                </p>
+            <div class="section2">
 
-                <h3>Help us understand your needs</h3>
+                <form id="inquiryForm">
+                    <h2>Send inquiry</h2>
 
-                <ul>
-                    <li>Packaging category</li>
-                    <li>Item dimensions and weight</li>
-                    <li>Approximate quantity</li>
-                    <li>Intended use or packing method</li>
-                </ul>
+                    <p class="text-form">
+                        Fields marked required must be completed.
+                    </p>
+
+                    <p class="text-enquiry">Enquiry type (required)</p>
+
+                    <div class="box-btn">
+                        <button type="button" class="product-btn active"
+                            data-enquiry="Product inquiry" aria-pressed="true">
+                            Product inquiry
+                        </button>
+
+                        <button type="button" class="partnership-btn"
+                            data-enquiry="Partnership" aria-pressed="false">
+                            Partnership
+                        </button>
+                    </div>
+
+                    <input type="hidden" id="enquiryType"
+                        name="enquiryType" value="Product inquiry">
+
+
+                    <div class="form-group1">
+                        <div class="fullname-form">
+                            <label for="fullName">Full name *</label>
+                            <input type="text" id="fullName" name="fullName"
+                                placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="email-form">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email"
+                                placeholder="Enter your email" required>
+                        </div>
+                    </div>
+
+
+                    <div class="form-group2">
+                        <div class="company-form">
+                            <label for="company">Company/Organization</label>
+                            <input type="text" id="company" name="company"
+                                placeholder="Enter your company name">
+                        </div>
+
+                        <div class="phone-form">
+                            <label for="phone">Phone number</label>
+                            <input type="tel" id="phone" name="phone"
+                                placeholder="Enter your phone number">
+                        </div>
+                    </div>
+
+
+                    <div class="message-form">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message"
+                            placeholder="Tell us what you need"
+                            rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        Send inquiry
+                    </button>
+                </form>
+
+
+                <aside class="box-partnership">
+                    <h3>Based in Phnom Penh</h3>
+
+                    <p>
+                        Mekong Pack Solutions<br>
+                        Phnom Penh, Cambodia
+                    </p>
+
+                    <span>Contact details</span>
+
+                    <p>
+                        mekongpacksolution@gmail.com<br>
+                        +855 869 642 88
+                    </p>
+
+                    <h3>Help us understand your needs</h3>
+
+                    <ul>
+                        <li>Packaging category</li>
+                        <li>Item dimensions and weight</li>
+                        <li>Approximate quantity</li>
+                        <li>Intended use or packing method</li>
+                    </ul>
+                </aside>
 
             </div>
 
-        </section>
 
-
-        <section class="section3">
-
-            <h2>Interested in working together?</h2>
-
-            <p>
-                Suppliers and partners: introduce your organization,
-                the packaging you supply or the collaboration you propose.
-            </p>
+            <section class="section3">
+                <h2>Interested in working together?</h2>
+                <p>
+                    Suppliers and partners: introduce your organization,
+                    the packaging you supply or the collaboration you propose.
+                </p>
+            </section>
 
         </section>
 
-    </section>
+    </main>
 
 
     <!-- FOOTER -->
     <footer>
-
         <div class="footer-container">
 
             <div class="box-logo">
-                <img src="/images/logo.png" alt="Mekong Packaging Logo">
+                <img src="/images/logo.png" alt="Mekong Pack Solutions Logo">
 
                 <p>
                     © Mekong Pack Solutions • Classroom concept.<br>
@@ -489,22 +596,18 @@
                 </p>
             </div>
 
-
-            <div class="box-link">
+            <nav class="box-link" aria-label="Footer navigation">
                 <h3>Explore</h3>
-
                 <a href="#home">Home</a>
                 <a href="#about">About</a>
                 <a href="#products">Products</a>
                 <a href="#contact">Contact / Partnership</a>
-            </div>
-
+            </nav>
 
             <div class="box-contact">
                 <h3>Contact us</h3>
 
                 <div class="contact-list">
-
                     <div class="contact-item">
                         <i class="fa-solid fa-phone"></i>
                         <span>+855 869 642 88</span>
@@ -519,13 +622,15 @@
                         <i class="fa-solid fa-location-dot"></i>
                         <span>Phnom Penh, Cambodia</span>
                     </div>
-
                 </div>
             </div>
 
         </div>
-
     </footer>
+
+
+    <!-- Keep your existing product-search JavaScript file -->
+    <script src="script.js"></script>
 
 </body>
 </html>

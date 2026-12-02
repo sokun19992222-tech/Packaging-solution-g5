@@ -8,19 +8,17 @@
     padding: 0;
     box-sizing: border-box;
 }
+
 html {
     scroll-behavior: smooth;
     scroll-padding-top: 100px;
 }
-
 
 body {
     background-color: #FFFFFF;
     font-family: 'Inter', Arial, sans-serif;
     color: #1E293B;
     overflow-x: hidden;
-
-    /* Make space for the fixed navbar */
     padding-top: 80px;
 }
 
@@ -30,15 +28,22 @@ img {
 }
 
 button,
-input {
+input,
+textarea {
     font: inherit;
 }
 
-.container {
+button {
+    cursor: pointer;
+}
+
+.container,
+.section-inner {
     width: 100%;
     max-width: 1200px;
     margin: 0 auto;
-    padding: 0 40px;
+    padding-left: 40px;
+    padding-right: 40px;
 }
 
 
@@ -48,20 +53,24 @@ input {
 
 .header {
     width: 100%;
-    min-height: 80px;
-    background-color: #DC2626;
+    height: 80px;
+    padding: 12px 5%;
 
     display: flex;
     align-items: center;
     justify-content: space-between;
 
-    padding: 12px 5%;
+    background-color: #DC2626;
 
-    /* Keep navbar at the top */
     position: fixed;
     top: 0;
     left: 0;
     z-index: 1000;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
 }
 
 .logo img {
@@ -77,8 +86,8 @@ input {
 }
 
 .navbar a {
-    text-decoration: none;
     color: #FFFFFF;
+    text-decoration: none;
     font-size: 17px;
     font-weight: 700;
     transition: color 0.3s ease;
@@ -88,21 +97,26 @@ input {
     color: #FECACA;
 }
 
+.hamburger,
+.mobile-nav {
+    display: none;
+}
+
 
 /* =========================================
-   3. HOME & ABOUT HERO SECTIONS
+   3. HERO SECTIONS
 ========================================= */
 
 .hero {
     width: 100%;
     min-height: 500px;
-    background-color: #FEF2F2;
+    padding: 64px 40px;
 
     display: flex;
     justify-content: center;
     align-items: center;
 
-    padding: 64px 40px;
+    background-color: #FEF2F2;
 }
 
 .hero-container {
@@ -194,7 +208,7 @@ input {
 
 
 /* =========================================
-   5. CUSTOMER NEEDS SECTION
+   5. CUSTOMER NEEDS
 ========================================= */
 
 .needs-section {
@@ -212,7 +226,7 @@ input {
 
 .needs-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 24px;
 }
 
@@ -244,13 +258,6 @@ input {
     padding: 72px 0;
 }
 
-.section-inner {
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 40px;
-}
-
 .about-section-title {
     font-family: 'Poppins', Arial, sans-serif;
     font-size: 28px;
@@ -260,16 +267,16 @@ input {
 }
 
 .about-section-subtitle {
+    max-width: 760px;
     font-size: 16px;
     line-height: 1.6;
     color: #64748B;
-    max-width: 760px;
     margin-bottom: 36px;
 }
 
 .about-cards-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 24px;
 }
 
@@ -303,14 +310,13 @@ input {
 .image {
     width: 100%;
     min-height: 360px;
-
-    background-color: #FEF2F2;
+    padding: 50px 5%;
 
     display: flex;
     flex-direction: column;
     justify-content: center;
 
-    padding: 50px 5%;
+    background-color: #FEF2F2;
 }
 
 .image h4 {
@@ -340,6 +346,7 @@ input {
     width: 100%;
     max-width: 500px;
     height: 48px;
+    margin-top: 24px;
 
     display: flex;
     align-items: center;
@@ -348,13 +355,12 @@ input {
     border: 1px solid #E5E7EB;
     border-radius: 6px;
     overflow: hidden;
-
-    margin-top: 24px;
 }
 
 .search-box input {
     flex: 1;
     min-width: 0;
+    width: 100%;
     height: 100%;
     padding: 0 15px;
 
@@ -372,7 +378,6 @@ input {
     color: #FFFFFF;
 
     font-weight: 600;
-    cursor: pointer;
     transition: 0.3s;
 }
 
@@ -394,12 +399,9 @@ input {
 
 .category-container {
     width: 100%;
-
     display: flex;
-    align-items: center;
     flex-wrap: wrap;
     gap: 16px;
-
     padding: 10px 0 24px;
 }
 
@@ -417,11 +419,11 @@ input {
     transition: 0.3s ease;
 }
 
-.category-box:hover {
+.category-box:hover,
+.category-box.active {
     background-color: #DC2626;
     color: #FFFFFF;
     border-color: #DC2626;
-    cursor: pointer;
 }
 
 
@@ -431,15 +433,12 @@ input {
 
 .main-container {
     width: 100%;
-
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 24px;
-
     padding: 20px 0 50px;
 }
 
-.card,
 .product-card {
     width: 100%;
     min-width: 0;
@@ -456,24 +455,19 @@ input {
     transition: 0.3s ease;
 }
 
-.card:hover,
 .product-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
 }
 
-.card img,
 .product-card img {
     width: 100%;
     height: 180px;
-
     object-fit: cover;
     border-radius: 8px;
-
     margin-bottom: 14px;
 }
 
-.card .box,
 .product-card .box {
     color: #DC2626;
     font-size: 13px;
@@ -481,15 +475,13 @@ input {
     margin-bottom: 8px;
 }
 
-.card h3,
 .product-card h3 {
     color: #111827;
     font-size: 18px;
     margin-bottom: 10px;
 }
 
-.card h5,
-.product-card h5 {
+.product-description {
     color: #64748B;
     font-size: 14px;
     font-weight: 400;
@@ -497,11 +489,9 @@ input {
     margin-bottom: 20px;
 }
 
-.button,
-.button-h {
+.product-card .button {
     width: 100%;
     margin-top: auto;
-
     display: block;
     padding: 13px 10px;
 
@@ -518,8 +508,7 @@ input {
     transition: 0.3s ease;
 }
 
-.button:hover,
-.button-h:hover {
+.product-card .button:hover {
     background-color: #B91C1C;
 }
 
@@ -529,7 +518,7 @@ input {
 ========================================= */
 
 .guide-box {
-    width: 90%;
+    width: calc(100% - 48px);
     max-width: 1200px;
 
     margin: 20px auto 40px;
@@ -559,7 +548,7 @@ input {
 
 .guide-box__grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
 }
 
@@ -567,6 +556,7 @@ input {
     display: flex;
     align-items: flex-start;
     gap: 16px;
+    min-width: 0;
 
     padding: 20px;
 
@@ -606,36 +596,37 @@ input {
 
 
 /* =========================================
-   11. CONTACT SECTION HEADING
+   11. CONTACT SECTION
 ========================================= */
 
-#contact > .hero {
+.contact-hero {
+    width: 100%;
     min-height: 300px;
-    height: auto;
+    padding: 55px 8%;
 
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     justify-content: center;
-
-    padding: 55px 8%;
     gap: 12px;
+
+    background-color: #FEF2F2;
 }
 
-#contact > .hero span {
+.contact-hero span {
     color: #DC2626;
     font-size: 13px;
     font-weight: 700;
     letter-spacing: 1.5px;
 }
 
-#contact > .hero h1 {
+.contact-hero h1 {
     font-size: clamp(28px, 4vw, 40px);
     line-height: 1.2;
     color: #1E293B;
 }
 
-#contact > .hero p {
+.contact-hero p {
     max-width: 650px;
     color: #64748B;
     font-size: 15px;
@@ -644,7 +635,7 @@ input {
 
 
 /* =========================================
-   12. CONTACT FORM & INFORMATION
+   12. CONTACT FORM LAYOUT
 ========================================= */
 
 #contact .section2 {
@@ -663,8 +654,6 @@ input {
 #contact form {
     width: 100%;
     min-width: 0;
-    height: auto;
-    margin: 0;
 }
 
 #contact form h2 {
@@ -680,13 +669,14 @@ input {
     margin-top: 18px;
 }
 
+
+/* Enquiry buttons */
+
 .box-btn {
     width: 100%;
-
     display: flex;
     flex-wrap: wrap;
     gap: 14px;
-
     margin-top: 22px;
 }
 
@@ -694,7 +684,6 @@ input {
 .partnership-btn {
     flex: 1;
     min-height: 48px;
-
     padding: 10px 15px;
 
     border: 1px solid #DC2626;
@@ -703,7 +692,6 @@ input {
     font-size: 14px;
     font-weight: 700;
 
-    cursor: pointer;
     transition: 0.3s ease;
 }
 
@@ -712,8 +700,10 @@ input {
     color: #FFFFFF;
 }
 
-.product-btn:hover {
+.product-btn:hover,
+.product-btn.active {
     background-color: #B91C1C;
+    color: #FFFFFF;
 }
 
 .partnership-btn {
@@ -721,7 +711,8 @@ input {
     color: #DC2626;
 }
 
-.partnership-btn:hover {
+.partnership-btn:hover,
+.partnership-btn.active {
     background-color: #FEF2F2;
 }
 
@@ -755,11 +746,10 @@ input {
     margin-bottom: 8px;
 }
 
-#contact form input {
+#contact form input,
+#contact form textarea {
     width: 100%;
-    height: 44px;
-
-    padding: 0 12px;
+    padding: 12px;
 
     border: 1px solid #D1D5DB;
     border-radius: 7px;
@@ -768,15 +758,26 @@ input {
     outline: none;
 
     font-size: 14px;
-    margin: 0;
 }
 
-#contact form input:focus {
+#contact form input {
+    height: 44px;
+}
+
+#contact form textarea {
+    min-height: 120px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+#contact form input:focus,
+#contact form textarea:focus {
     border-color: #DC2626;
     box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
 }
 
-#contact form input::placeholder {
+#contact form input::placeholder,
+#contact form textarea::placeholder {
     color: #A1A1AA;
     font-size: 13px;
 }
@@ -786,14 +787,9 @@ input {
     margin-top: 24px;
 }
 
-#contact form input.message {
-    height: 100px;
-}
-
-#contact form .btn {
+.submit-btn {
     width: 160px;
     min-height: 46px;
-
     margin-top: 22px;
 
     background-color: #DC2626;
@@ -805,25 +801,25 @@ input {
     font-size: 15px;
     font-weight: 700;
 
-    cursor: pointer;
     transition: 0.3s ease;
 }
 
-#contact form .btn:hover {
+.submit-btn:hover {
     background-color: #B91C1C;
     transform: translateY(-2px);
 }
 
 
-/* Partnership information box */
+/* =========================================
+   13. PARTNERSHIP INFORMATION
+========================================= */
 
 .box-partnership {
     width: 100%;
     height: auto;
+    padding: 28px;
 
     background-color: #FEF2F2;
-
-    padding: 28px;
     border-radius: 12px;
 
     line-height: 1.7;
@@ -863,26 +859,21 @@ input {
     margin-bottom: 7px;
 }
 
-.small-text {
-    font-size: 12px !important;
-}
-
 
 /* =========================================
-   13. PARTNERSHIP CTA
+   14. PARTNERSHIP CTA
 ========================================= */
 
 .section3 {
     width: 100%;
     min-height: 230px;
+    padding: 45px 8%;
 
     display: flex;
     flex-direction: column;
     justify-content: center;
 
-    padding: 45px 8%;
-
-    background-color: white;
+    background-color: #FFFFFF;
 }
 
 .section3 h2 {
@@ -900,15 +891,14 @@ input {
 
 
 /* =========================================
-   14. FOOTER
+   15. FOOTER
 ========================================= */
 
 footer {
     width: 100%;
     background-color: #DC2626;
     color: #FFFFFF;
-
-    padding: 44px 5%;
+    padding: 60px 5% 40px;
 }
 
 .footer-container {
@@ -917,74 +907,76 @@ footer {
     margin: 0 auto;
 
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    align-items: stretch;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: 40px;
+    align-items: start;
+}
+
+.box-logo,
+.box-link,
+.box-contact {
+    min-width: 0;
 }
 
 .box-logo {
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    padding: 0 24px;
+    align-items: flex-start;
+    gap: 18px;
 }
 
 .box-logo img {
-    width: 190px;
+    width: 170px;
     height: auto;
     object-fit: contain;
-    margin-bottom: 16px;
 }
 
 .box-logo p {
     font-size: 13px;
-    line-height: 1.6;
-    text-align: center;
-    color: #FFFFFF;
+    line-height: 1.8;
+    color: #FEE2E2;
 }
 
 .box-link {
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 16px;
+    align-items: flex-start;
+    gap: 14px;
 
-    padding: 10px 24px;
+    padding: 0 30px;
 
-    border-left: 1px solid rgba(255,255,255,0.6);
-    border-right: 1px solid rgba(255,255,255,0.6);
+    border-left: 1px solid rgba(255, 255, 255, 0.4);
+    border-right: 1px solid rgba(255, 255, 255, 0.4);
 }
 
 .box-link h3,
 .box-contact h3 {
-    font-size: 16px;
+    font-size: 17px;
     font-weight: 700;
-    margin-bottom: 5px;
+    margin-bottom: 8px;
 }
 
 .box-link a {
-    color: #FFFFFF;
+    color: #FEE2E2;
     text-decoration: none;
     font-size: 14px;
-    font-weight: 600;
-    transition: 0.3s;
+    transition: 0.3s ease;
 }
 
 .box-link a:hover {
-    color: #FECACA;
+    color: #FFFFFF;
+    transform: translateX(4px);
 }
 
 .box-contact {
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 18px;
-    padding: 0 24px;
+    align-items: flex-start;
+    gap: 20px;
 }
 
 .contact-list {
+    width: 100%;
     display: flex;
     flex-direction: column;
     gap: 18px;
@@ -992,21 +984,30 @@ footer {
 
 .contact-item {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 12px;
 
+    min-width: 0;
+
     font-size: 14px;
-    color: #FFFFFF;
+    line-height: 1.6;
+    color: #FEE2E2;
 }
 
 .contact-item i {
     width: 18px;
     flex-shrink: 0;
+    margin-top: 3px;
+}
+
+.contact-item span {
+    min-width: 0;
+    overflow-wrap: anywhere;
 }
 
 
 /* =========================================
-   15. TABLET RESPONSIVE
+   16. TABLET RESPONSIVE
 ========================================= */
 
 @media (max-width: 992px) {
@@ -1033,31 +1034,49 @@ footer {
 
     .needs-grid,
     .about-cards-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     #contact .section2 {
         grid-template-columns: 1fr;
     }
 
-    .box-partnership {
-        max-width: none;
+    .footer-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px;
+    }
+
+    .box-link {
+        border-right: none;
+        padding-right: 0;
+    }
+
+    .box-contact {
+        grid-column: 1 / -1;
     }
 }
 
 
 /* =========================================
-   16. MOBILE RESPONSIVE
+   17. MOBILE RESPONSIVE
 ========================================= */
 
 @media (max-width: 768px) {
 
+    html {
+        scroll-padding-top: 85px;
+    }
+
+    body {
+        padding-top: 80px;
+    }
+
     /* Header */
 
     .header {
-        flex-direction: column;
-        gap: 16px;
-        padding: 16px 20px;
+        height: 80px;
+        padding: 10px 20px;
+        flex-direction: row;
     }
 
     .logo img {
@@ -1065,14 +1084,47 @@ footer {
     }
 
     .navbar {
-        width: 100%;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 20px;
+        display: none;
     }
 
-    .navbar a {
-        font-size: 14px;
+    .hamburger {
+        display: block;
+        background: none;
+        border: none;
+        color: #FFFFFF;
+        font-size: 25px;
+        padding: 8px;
+    }
+
+    .mobile-nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+        padding: 20px;
+
+        display: none;
+        flex-direction: column;
+        gap: 18px;
+
+        background-color: #FFFFFF;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .mobile-nav.active {
+        display: flex;
+    }
+
+    .mobile-nav a {
+        color: #1E293B;
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: 600;
+    }
+
+    .mobile-nav a:hover {
+        color: #DC2626;
     }
 
 
@@ -1155,6 +1207,22 @@ footer {
         gap: 16px;
     }
 
+    .product-card {
+        padding: 12px;
+    }
+
+    .product-card img {
+        height: 150px;
+    }
+
+    .product-card h3 {
+        font-size: 16px;
+    }
+
+    .product-description {
+        font-size: 13px;
+    }
+
     .guide-box {
         padding: 24px;
     }
@@ -1166,10 +1234,9 @@ footer {
 
     /* Contact */
 
-    #contact > .hero {
+    .contact-hero {
         min-height: auto;
         padding: 45px 25px;
-        text-align: left;
     }
 
     #contact .section2 {
@@ -1184,43 +1251,50 @@ footer {
 
     /* Footer */
 
+    footer {
+        padding: 45px 25px 30px;
+    }
+
     .footer-container {
         grid-template-columns: 1fr;
-        gap: 28px;
+        gap: 25px;
     }
 
     .box-logo,
     .box-link,
     .box-contact {
-        padding: 20px;
-    }
-
-    .box-link {
-        border-left: none;
-        border-right: none;
-        border-top: 1px solid rgba(255,255,255,0.5);
-        border-bottom: 1px solid rgba(255,255,255,0.5);
+        align-items: center;
+        text-align: center;
+        padding: 20px 0;
     }
 
     .box-logo p {
         text-align: center;
     }
+
+    .box-link {
+        border-left: none;
+        border-right: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.4);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+    }
+
+    .contact-list {
+        max-width: 320px;
+        align-items: flex-start;
+    }
+
+    .contact-item {
+        text-align: left;
+    }
 }
 
 
 /* =========================================
-   17. SMALL MOBILE
+   18. SMALL MOBILE
 ========================================= */
 
 @media (max-width: 480px) {
-
-    .navbar {
-        gap: 14px;
-    }
-
-    .navbar a {
-        font-size: 13px;
-    }
 
     .title h1 {
         font-size: 28px;
@@ -1279,7 +1353,7 @@ footer {
         flex: auto;
     }
 
-    #contact form .btn {
+    .submit-btn {
         width: 100%;
     }
 
